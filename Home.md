@@ -9,6 +9,6 @@ For more information see:
 
 ### Project status
 
-[Travis-CI](https://travis-ci.com/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/) | [PyPI](https://pypi.python.org/pypi)
---- | --- | --- | --- 
-[![build status](https://travis-ci.com/log2timeline/dfkinds.svg?branch=master)](https://travis-ci.com/log2timeline/dfkinds) | [![Build status](https://ci.appveyor.com/api/projects/status/yv4jv7ittyb16xs7?svg=true)](https://ci.appveyor.com/project/joachimmetz/dfkinds) | [![Coverage Status](https://coveralls.io/repos/log2timeline/dfkinds/badge.svg?branch=master)](https://coveralls.io/r/log2timeline/dfkinds?branch=master) | [![PyPI version](https://badge.fury.io/py/dfkinds.svg)](https://badge.fury.io/py/dfkinds)
+Status | [Codecov](https://codecov.io/) | [Read the Docs](https://readthedocs.org/) | [PyPI](https://pypi.python.org/pypi)
+--- | --- | --- | ---
+![test_tox](https://github.com/log2timeline/dfkinds/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/log2timeline/dfkinds/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/dfkinds) | [![Documentation Status](https://readthedocs.org/projects/dfkinds/badge/?version=latest)](https://dfkinds.readthedocs.io/en/latest/?badge=latest) | [![PyPI version](https://badge.fury.io/py/dfkinds.svg)](https://badge.fury.i
